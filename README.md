@@ -20,5 +20,3 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/gabrielalimact/)
 [![Email](https://img.shields.io/badge/Email-C5221F?style=for-the-badge)](mailto:gabrielalimact@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-C13584?style=for-the-badge)](https://www.instagram.com/gabicena.daily/)
-
-<img src="https://raw.githubusercontent.com/gabrielalimact/gabrielalimact/output/github-contribution-grid-snake.svg" alt="Animation of a snake eating my GitHub contribution graph" width="100%" />
